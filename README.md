@@ -5,7 +5,7 @@ An independently developed Android application built with Kotlin that identifies
 ## Demo Video
 
 Watch the application demo:
-[Click here to watch the demo video](https://drive.google.com/file/d/1VXa6zjWh9X3ickzHOJ5TqbN_OH-aJZYk/view?usp=drive_link)
+[Click here to watch the demo video](https://drive.google.com/file/d/1ILEzC-NsHh7AKVt--eKNeZpnZMjkINry/view?usp=sharing)
 
 ## Features
 
