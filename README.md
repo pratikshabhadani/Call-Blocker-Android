@@ -138,6 +138,3 @@ The application follows the **Model-View-ViewModel (MVVM)** architecture with a 
 - Perform accessibility testing using Switch Access and Voice Access.
 - Validate call-screening behavior across different Android versions and device manufacturers.
 
-## Repository
-
-[GitHub – Call Blocker Android](https://github.com/pratikshabhadani/Call-Blocker-Android/tree/main)
