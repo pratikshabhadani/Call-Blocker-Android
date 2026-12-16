@@ -5,7 +5,7 @@ An independently developed Android application built with Kotlin that identifies
 ## Demo Video
 
 Watch the application demo:
-[Click here to watch the demo video](demo-video-callblocker.mp4)
+[Click here to watch the demo video]([demo-video-callblocker.mp4](https://drive.google.com/file/d/1VXa6zjWh9X3ickzHOJ5TqbN_OH-aJZYk/view?usp=drive_link))
 
 ## Features
 
